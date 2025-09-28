@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: auto 1fr auto;
+  height: 100vh;
+  margin: 30px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+header {
+  grid-area: header;
+  background: #333;
+  color: white;
+  padding: 20px;
+}
+
+aside {
+  grid-area: sidebar;
+  background: #eee;
+  padding: 20px;
+}
+
+main {
+  grid-area: main;
+  background: #fafafa;
+  padding: 20px;
+}
+
+footer {
+  grid-area: footer;
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
